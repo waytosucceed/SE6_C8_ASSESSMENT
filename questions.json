@@ -1,0 +1,341 @@
+{
+  "heading": "Math_Assess_SE6M1",
+  "topics": [
+    {
+      "heading": "ASSESSMENT",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "A train travels 600 km in 5 hours. How many kilometers does it cover in 2 hours, at the same speed?",
+    "options": [
+      { "text": "200 km" },
+      { "text": "240 km" },
+      { "text": "180 km" },
+      { "text": "300 km" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "A carton can hold 8 boxes. If a warehouse has 456 boxes, how many full cartons can be packed and how many boxes will be left?",
+    "options": [
+      { "text": "57 cartons, 0 left" },
+      { "text": "56 cartons, 8 left" },
+      { "text": "57 cartons, 1 left" },
+      { "text": "55 cartons, 6 left" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "A number is made using digits 4, 5, 0, and 2 (only once each). What is the difference between the value of the digit 5 in the highest number and the value of digit 5 in the smallest number?",
+    "options": [
+      { "text": "4950" },
+      { "text": "4995" },
+      { "text": "5000" },
+      { "text": "4500" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Four friends ordered 3 pizzas for $360. One of them forgot his wallet, so the remaining three paid the bill equally. Later, the friend who hadn’t paid gave $90 to only one of the three who had paid.<br> How much less did that one friend who received $90 end up paying compared to each of the other two friends?",
+    "options": [
+      { "text": "$90" },
+      { "text": "$60" },
+      { "text": "$120" },
+      { "text": "$30" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "What is the value of the expression:<br> {[(36 ÷ 3) × (2 + 4)] – (5² – 4)} ÷ 3",
+    "options": [
+      { "text": "26" },
+      { "text": "23" },
+      { "text": "21" },
+      { "text": "17" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": "At 12 noon, the temperature was 10°C above zero. If the temperature drops by 2°C every hour, at what time will it reach 8°C below zero?",
+    "options": [
+      { "text": "5 PM" },
+      { "text": "8 PM" },
+      { "text": "9 PM" },
+      { "text": "10 PM" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "In a class quiz, Ram earned 20 marks. Each correct answer gives 3 marks and each incorrect one deducts 2 marks. If Ram got 12 answers right, how many wrong ones did he attempt?",
+    "options": [
+      { "text": "6" },
+      { "text": "8" },
+      { "text": "5" },
+      { "text": "4" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "In a 10-question test, 5 marks are given for each right answer and 3 marks are deducted for each wrong one. If Mohan got 4 questions right and 6 wrong, what’s his final score?",
+    "options": [
+      { "text": "10" },
+      { "text": "15" },
+      { "text": "8" },
+      { "text": "2" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "A shopkeeper has $5, $10, and $20 notes. He wants to give $100 using exactly 7 notes. What is the maximum number of $20 notes he can give?",
+    "options": [
+      { "text": "4" },
+      { "text": "3" },
+      { "text": "2" },
+      { "text": "1" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Which least number must be added to either 33 and 44 to make them co-prime?",
+    "options": [
+      { "text": "1" },
+      { "text": "3" },
+      { "text": "5" },
+      { "text": "2" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Which of the following numbers closest to 23801 are divisible by 9?",
+    "options": [
+      { "text": "23800 and 23809" },
+      { "text": "23803 and 23812" },
+      { "text": "23799 and 23808" },
+      { "text": "23796 and 23805" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": "If 8 divides both 14640 and 30744, which of the following must also be divisible by 8?",
+    "options": [
+      { "text": "Only their sum" },
+      { "text": "Only their difference" },
+      { "text": "Both their sum and difference" },
+      { "text": "Neither" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Which of the following is the largest?",
+    "options": [
+      { "text": "3rd multiple of 19" },
+      { "text": "5th multiple of 13" },
+      { "text": "2nd multiple of 27" },
+      { "text": "4th multiple of 16" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Six bells begin ringing simultaneously and ring at intervals of 8, 10, and 12 seconds respectively. How many times will all the bells ring together in a span of 31 minutes?",
+    "options": [
+      { "text": "4" },
+      { "text": "10" },
+      { "text": "15" },
+      { "text": "16" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": "Two steel rods measure 144 cm and 96 cm in length. A metalworker wants to cut both rods into pieces of equal length without any leftovers.<br>What is the greatest possible length of each piece?",
+    "options": [
+      { "text": "12 cm" },
+      { "text": "24 cm" },
+      { "text": "36 cm" },
+      { "text": "48 cm" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": "A bicycle workshop uses three machines that make one cycle every 12, 18, and 24 minutes respectively. If all machines start working at 10:00 AM, how many total cycles will they produce when they all finish a cycle at the same time?",
+    "options": [
+      { "text": "13" },
+      { "text": "12" },
+      { "text": "11" },
+      { "text": "10" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "What is the largest four-digit number that is completely divisible by 15, 25, 40, and 75?",
+    "options": [
+      { "text": "9000" },
+      { "text": "9400" },
+      { "text": "9600" },
+      { "text": "9800" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Two numbers have a product of 4107 and their HCF is 37. What is the larger number?",
+    "options": [
+      { "text": "111" },
+      { "text": "104" },
+      { "text": "107" },
+      { "text": "185" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Mariam is preparing to mail three envelopes. The required postage for the envelopes is $24, $32, and $40. She wants to use stamps of only one denomination to pay the postage on all three without any leftover amount.<br> What is the highest stamp value she should choose?",
+    "options": [
+      { "text": "$2" },
+      { "text": "$4" },
+      { "text": "$6" },
+      { "text": "$8" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": "What is the smallest number that must be added to 2497 so the result is divisible by 3, 4, 5, and 6?",
+    "options": [
+      { "text": "3" },
+      { "text": "13" },
+      { "text": "23" },
+      { "text": "33" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": "The HCF of two numbers is 33, and their LCM is 4719. If one of the numbers gives a quotient of 3 when divided by 121, what is the second number?",
+    "options": [
+      { "text": "489" },
+      { "text": "329" },
+      { "text": "429" },
+      { "text": "420" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 22,
+    "question": "Two signal lights blink every 20 minutes and 28 minutes respectively. If both lights flash together at 10:00 AM, at what time will they next blink together? Also, how many times will the first light have blinked by then?",
+    "options": [
+      { "text": "11:40 AM, 5 times" },
+      { "text": "2:20 PM, 9 times" },
+      { "text": "4:40 PM, 14 times" },
+      { "text": "12:20 PM, 7 times" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 23,
+    "question": "What is the smallest number that must be doubled to be exactly divisible by 12, 18, 21, and 30?",
+    "options": [
+      { "text": "196" },
+      { "text": "630" },
+      { "text": "1260" },
+      { "text": "2520" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "question": "Find the smallest number which, when divided by 5, 6, 7, and 8, leaves a remainder of 3, but is exactly divisible by 9.",
+    "options": [
+      { "text": "1677" },
+      { "text": "1683" },
+      { "text": "2523" },
+      { "text": "3363" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 25,
+    "question": "What is the smallest multiple of 7 that leaves a remainder of 4 when divided by 6, 9, 15, and 18?",
+    "options": [
+      { "text": "74" },
+      { "text": "94" },
+      { "text": "184" },
+      { "text": "364" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 26,
+    "question": "In a special code, digits are represented as:<br>0 = a, 1 = b, 2 = c, 3 = d, 4 = e, 5 = f, 6 = g, 7 = h, 8 = i, 9 = j, and 10 is written as \"ba\".<br>What is the value of: (gd + if) − ba?",
+    "options": [
+      { "text": "135" },
+      { "text": "138" },
+      { "text": "141" },
+      { "text": "144" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 27,
+    "question": "If ‘+’ and ‘−’, and ‘×’ and ‘÷’ are interchanged, what is the value of:<br>36 + 4 − 6 × 2 ÷ 3",
+    "options": [
+      { "text": "35" },
+      { "text": "37" },
+      { "text": "39" },
+      { "text": "41" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 28,
+    "question": "If '+' and '−' are interchanged, and 5 and 10 are also interchanged, which equation becomes correct?",
+    "options": [
+      { "text": "5 + 10 − 8 = 13" },
+      { "text": "5 − 10 + 8 = 3" },
+      { "text": "Both A and B" },
+      { "text": "Neither A nor B" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 29,
+    "question": "Which two signs should be interchanged to make the equation correct?<br>9 × 10 ÷ 2 + 4 = 29",
+    "options": [
+      { "text": "÷ and +" },
+      { "text": "× and ÷" },
+      { "text": "× and +" },
+      { "text": "None of these" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 30,
+    "question": "Select the correct combination of mathematical signs that can sequentially replace the “@” signs to balance the equation:<br>16 @ 5 @ 4 @ 2 = 410 @ 5",
+    "options": [
+      { "text": "×, +, −, ÷" },
+      { "text": "+, ×, −, ÷" },
+      { "text": "+, −, ×, ÷" },
+      { "text": "×, −, +, ÷" }
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
